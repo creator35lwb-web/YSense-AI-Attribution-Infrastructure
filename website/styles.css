@@ -31,7 +31,10 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .skip:focus { transform: none; }
 .masthead, .footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .masthead { min-height: 5rem; }
-.wordmark { display: inline-flex; align-items: center; gap: .53rem; font-size: 1.4rem; font-weight: 630; letter-spacing: -.075em; text-decoration: none; }
+.wordmark { display: inline-flex; align-items: center; gap: .7rem; font-size: 1.28rem; font-weight: 600; letter-spacing: -.035em; white-space: nowrap; text-decoration: none; }
+.wordmark img { border-radius: 50%; border: 1px solid var(--ink); box-shadow: 0 0 0 2px var(--paper), 0 0 0 3px #ba9a61; }
+.wordmark .divider { color: #827b68; font-weight: 400; }
+.wordmark [lang] { letter-spacing: 0; }
 .masthead nav { display: flex; gap: clamp(1rem, 3vw, 2.6rem); }
 .masthead nav a, .footer > a:last-child { font-size: .94rem; font-weight: 500; }
 .masthead nav a { text-decoration: none; padding-block: .6rem; }
@@ -79,6 +82,7 @@ details[open] p { border-left: 2px solid var(--rule); padding-left: .85rem; font
 .about { background: #e2e9df; }
 .about-grid { grid-template-columns: minmax(0, 1.22fr) minmax(0, .78fr); }
 .about-grid > div > p { max-width: 57ch; margin-top: .8rem; }
+.founder-links { display: flex; flex-wrap: wrap; gap: 0 1.4rem; }
 .related { border-left: 1px solid #9eaa9b; padding-left: clamp(1.5rem, 4vw, 4rem); }
 .related-label { display: block; margin-bottom: .6rem; }
 .footer { padding-block: 1.7rem; }
@@ -100,6 +104,11 @@ details[open] p { border-left: 2px solid var(--rule); padding-left: .85rem; font
   .related { border-left: none; border-top: 1px solid #9eaa9b; padding: 1.7rem 0 0; }
 }
 @media (max-width: 30rem) {
+  .masthead { flex-wrap: wrap; gap: .25rem 1rem; padding-block: .85rem .65rem; }
+  .masthead .wordmark { font-size: 1rem; }
+  .masthead .wordmark img { width: 2rem; height: 2rem; }
+  .masthead nav { flex-wrap: wrap; }
+  .footer { flex-wrap: wrap; }
   .masthead nav { gap: .9rem; }
   .masthead nav a { font-size: .875rem; }
   .entry { grid-template-columns: 1fr; gap: .6rem; }

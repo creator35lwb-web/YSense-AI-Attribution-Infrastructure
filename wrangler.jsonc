@@ -1,0 +1,11 @@
+// Cloudflare deployment config for the YSenseAI research homepage.
+// The site is prebuilt HTML, CSS, fonts and one image in ./website, and
+// Cloudflare serves those files directly. No server code runs and no
+// secrets are needed. Unknown paths return a plain 404.
+// The Worker name in the Cloudflare dashboard must match "name" below,
+// or Workers Builds fails.
+{
+  "name": "ysenseai-research",
+  "compatibility_date": "2026-12-10",
+  "assets": { "directory": "./website" }
+}
